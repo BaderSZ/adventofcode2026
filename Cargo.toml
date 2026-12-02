@@ -9,6 +9,7 @@ repository = "https://github.com/BaderSZ/adventofcode2026"
 license = "MIT"
 
 [dependencies]
+itertools = "0.15.0"
 
 [lints.rust]
 unsafe_code = "forbid"
