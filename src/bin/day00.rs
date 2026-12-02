@@ -23,17 +23,17 @@ fn part2(_: &str) -> Result<usize, Error> {
 
 #[cfg(test)]
 mod tests {
+    use advent_2026::Error::Unsolved;
+
     use super::*;
 
     #[test]
     fn day00_part1_example() -> Result<(), Error> {
-        // assert_eq!(part1("")?, 0);
-        Ok(())
+        Err(Unsolved)
     }
 
     #[test]
     fn day00_part2_example() -> Result<(), Error> {
-        // assert_eq!(part2("")?, 0);
-        Ok(())
+        Err(Unsolved)
     }
 }
