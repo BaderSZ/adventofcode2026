@@ -10,7 +10,7 @@ pub mod error;
 
 pub use error::Error;
 
-/// Location of today day's puzzle input (crate root .. `/inputs/day01.txt`).
+/// Location of today's puzzle input (crate root .. `/inputs/day01.txt`).
 pub fn input_path(day: u8) -> String {
     format!("{}/inputs/day{day:02}.txt", env!("CARGO_MANIFEST_DIR"))
 }
